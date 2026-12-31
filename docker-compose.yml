@@ -150,7 +150,7 @@ services:
       - kafka-extended
 
   ksqldb-cli:
-    image: confluentinc/cp-ksqldb-cli:8.0.9
+    image: confluentinc/cp-ksqldb-cli:8.0.10
     container_name: ksqldb-cli
     depends_on:
       - broker
