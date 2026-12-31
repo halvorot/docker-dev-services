@@ -5,7 +5,7 @@ volumes:
 services:
 
   broker:
-    image: confluentinc/cp-kafka:8.4.1
+    image: confluentinc/cp-kafka:8.4.2
     hostname: broker
     container_name: broker
     ports:
